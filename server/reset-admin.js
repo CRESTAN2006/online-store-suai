@@ -1,5 +1,5 @@
 import bcrypt from 'bcryptjs'
-import { query, pool } from './config/db.js'
+import { query, pool } from './src/config/db.js'
 ;(async () => {
 	try {
 		// 1. Генерируем хеши паролей
