@@ -3,6 +3,7 @@ import react from '@vitejs/plugin-react'
 
 export default defineConfig({
 	plugins: [react()],
+	base: '/online-store-suai/',
 	server: {
 		host: true, // доступ со смартфона в локальной сети
 		port: 5173,
